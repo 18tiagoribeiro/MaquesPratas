@@ -1,14 +1,17 @@
 # Visual Studio
 .vs/
+**/.vs/
+
+# .NET
 bin/
 obj/
 
 # Node
 node_modules/
 dist/
-
-# Logs
-*.log
+.vite/
 
 # Environment
 .env
+.env.*
+!.env.example
